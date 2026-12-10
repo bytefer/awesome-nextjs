@@ -197,6 +197,7 @@
 - [Fumadocs](https://github.com/fuma-nama/fumadocs) - The beautiful docs framework with Next.js. Alternative to Nextra.
 - [Renoun](https://github.com/souporserious/renoun) - Documentation that matches the quality of your product.
 - [Opendocs](https://github.com/daltonmenezes/opendocs) - Next.js beautifully designed template that you can use for your projects for free with site, blog and docs support. Accessible. Customizable. Open Source with i18n support.
+- [PzzaDocs](https://github.com/pzzaworks/pzza-docs) - MDX documentation framework for Next.js with a sidebar, client-side search, Mermaid diagrams, KaTeX math and llms.txt output.
 
 ## Contributing
 
