@@ -186,6 +186,7 @@
 - [Next Portfolio Dev](https://github.com/smakosh/next-portfolio-dev) - A portfolio for developers.
 - [Nextjs Chakra Ui Portfolio Template](https://github.com/imadatyatalah/nextjs-chakra-ui-portfolio-template) - Next.js & Chakra-UI portfolio template.
 - [NextMotion](https://github.com/yoyocharlie/nextMotion) - An open-source portfolio template.
+- [Sadat Riyad Portfolio](https://sadatriyad.com) - Software engineer portfolio built with Next.js, showcasing projects and case studies including ClientHuntAi.
 
 ## Landing Page
 
