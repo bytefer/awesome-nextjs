@@ -72,6 +72,7 @@
 - [AI Content](https://github.com/nooqta/ai-content) - An AI Power content generator based on Next.js starter for Contentlayer that includes Tailwind CSS, MDX, and TypeScript.
 - [DocMind](https://github.com/PiotrWarzachowski/DocMind) - Open source AI pdf summary maker as next.js app.
 - [Nextjs Image Editor](https://github.com/Reflow-HQ/nextjs-image-editor) - AI image editor app built with Next.js and DALL-E.
+- [Velma Deepfake Detection Starter](https://github.com/modulate-ai/deepfake-detection-starter) - Next.js starter that checks whether a voice recording is real or AI-generated with the Velma Deepfake Detection API, with file upload, microphone and sample inputs and Vercel deploy.
 
 ## SaaS
 
