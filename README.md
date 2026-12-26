@@ -44,6 +44,7 @@
 - [Modelfusion Ollama Nextjs Starter](https://github.com/lgrammel/modelfusion-ollama-nextjs-starter) - Starter examples for using Next.js and the Vercel AI SDK with Ollama and ModelFusion.
 - [Supa Next Shad Auth](https://github.com/Sahil-Sharma-23/supa-next-shad-auth) - Next.js + Supabase Auth starter template with shadcn-UI and Tailwind CSS.
 - [Nextjs Starter Kit](https://github.com/datocms/nextjs-starter-kit) - This project aims to be a great starting point for your Next.js projects that need to interact with DatoCMS.
+- [Snow UI Dashboard Starter](https://github.com/holakirr/snow-ui-dashboard-starter) - MIT-licensed Next.js starter with three interactive TypeScript screens for orders, CRM and team settings.
 
 ## AI
 
