@@ -44,6 +44,7 @@
 - [Modelfusion Ollama Nextjs Starter](https://github.com/lgrammel/modelfusion-ollama-nextjs-starter) - Starter examples for using Next.js and the Vercel AI SDK with Ollama and ModelFusion.
 - [Supa Next Shad Auth](https://github.com/Sahil-Sharma-23/supa-next-shad-auth) - Next.js + Supabase Auth starter template with shadcn-UI and Tailwind CSS.
 - [Nextjs Starter Kit](https://github.com/datocms/nextjs-starter-kit) - This project aims to be a great starting point for your Next.js projects that need to interact with DatoCMS.
+- [Cmssy Next.js Starters](https://github.com/cmssy-io/examples) - App Router examples for [Forma (storefront)](https://github.com/cmssy-io/examples/tree/main/forma-store), [Pulse (SaaS landing page)](https://github.com/cmssy-io/examples/tree/main/pulse-saas) and [Folio (agency portfolio)](https://github.com/cmssy-io/examples/tree/main/folio-agency). Each runs with local content or a Cmssy workspace.
 
 ## AI
 
