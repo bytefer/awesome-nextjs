@@ -130,6 +130,7 @@
 - [Next Sanity](https://github.com/sanity-io/next-sanity) - Sanity.io toolkit for Next.js.
 - [Cookies Next](https://github.com/andreizanik/cookies-next) - Getting, setting and removing cookies on both client and server with next.js.
 - [NextStep](https://github.com/enszrlu/NextStep) - Lightweight onboarding library for Next.js.
+- [Silt](https://silt.app) - Mac app for designing directly on a running Next.js or Vite React app with local coding agents.
 
 ## Integrated
 
